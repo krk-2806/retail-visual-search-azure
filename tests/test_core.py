@@ -11,6 +11,7 @@ def test_review_gate():
 def test_parsing_defaults():
     assert parse_analysis({}) == ("", [])
     assert parse_prediction({}) == ("unknown", 0.0)
+    assert parse_analysis({"captionResult": {"text": "red bag"}})[0] == "red bag"
 
 def test_doc_shape():
     d = make_doc("x/y.png", "https://img", {"caption": {"text": "blue shirt"}, "tagsResult": {"values": [{"name": "shirt"}]}}, {"predictions": [{"tagName": "tops", "probability": 0.9}]}, [0.1, 0.2])

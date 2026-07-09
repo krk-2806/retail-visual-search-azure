@@ -4,7 +4,8 @@ def product_id(name):
     return base64.urlsafe_b64encode(name.encode()).decode().rstrip("=")
 
 def parse_analysis(r):
-    return r.get("caption", {}).get("text", ""), [t.get("name", "") for t in r.get("tagsResult", {}).get("values", []) if t.get("name")]
+    caption = r.get("captionResult") or r.get("caption") or {}
+    return caption.get("text", ""), [t.get("name", "") for t in r.get("tagsResult", {}).get("values", []) if t.get("name")]
 
 def parse_prediction(r):
     p = max(r.get("predictions", []), key=lambda x: x.get("probability", 0), default={})

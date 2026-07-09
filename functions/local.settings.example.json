@@ -1,0 +1,16 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "KEY_VAULT_URL": "",
+    "VISION_ENDPOINT": "",
+    "CUSTOM_VISION_ENDPOINT": "",
+    "CUSTOM_VISION_TRAINING_ENDPOINT": "",
+    "CUSTOM_VISION_PREDICTION_RESOURCE_ID": "",
+    "CUSTOM_VISION_PROJECT_ID": "",
+    "CUSTOM_VISION_PUBLISHED_NAME": "retail-classifier-v1",
+    "SEARCH_ENDPOINT": "",
+    "SEARCH_INDEX": "retail-products"
+  }
+}

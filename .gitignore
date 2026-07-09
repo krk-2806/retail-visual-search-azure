@@ -1,0 +1,9 @@
+.venv/
+.codex-local/
+__pycache__/
+.pytest_cache/
+local.settings.json
+.env
+data/custom-vision/
+data/products-10k/
+data/kaggle/

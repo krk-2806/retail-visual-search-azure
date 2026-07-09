@@ -19,10 +19,12 @@ Record the final Custom Vision performance here after training.
 
 | Category | Precision | Recall | Notes |
 | --- | ---: | ---: | --- |
-| shoes | TBD | TBD | Add more varied angles/colors if recall is low. |
-| bags | TBD | TBD | Add more training examples if confused with accessories. |
-| shirts | TBD | TBD | Add more sleeve/style variety if precision is low. |
-| watches | TBD | TBD | Replace with your actual fourth class if different. |
+| shoes | 1.0000 | 1.0000 | Strong result on the sample set; add more angles and colors for a stronger demo. |
+| bags | 1.0000 | 0.8333 | Needs more varied backpacks/handbags because recall is lower than the other classes. |
+| shirts | 1.0000 | 1.0000 | Strong result on the sample set; add more sleeve/style variety for production. |
+| watches | 1.0000 | 1.0000 | Strong result on the sample set; add more lighting/background variety for production. |
+
+Overall Custom Vision performance from Iteration 1: precision `1.0000`, recall `0.9583`.
 
 ## Responsible AI Note
 This system may mis-tag products when images are blurry, poorly lit, partially visible, or underrepresented in the training set. To reduce harm from incorrect metadata, predictions below the confidence threshold are marked `needsReview=true` and should be checked by a human before tags go live. The training dataset should include diverse product colors, styles, camera angles, sizes, and category examples so the classifier does not perform well only on the most common product types. Categories with low recall need more training images before production use.

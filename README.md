@@ -14,6 +14,9 @@ Azure-native retail image ingestion, automated tagging, vector indexing, and vis
 Use [DEPLOYMENT.md](DEPLOYMENT.md) for the tested end-to-end setup commands.
 Use [docs/SUBMISSION_GUIDE.md](docs/SUBMISSION_GUIDE.md) for the final screenshots, metrics, and Responsible AI checklist.
 
+## Live Demo
+Frontend: https://rvsproj31921-ui.azurewebsites.net
+
 ## Useful Commands
 ```powershell
 python search/create_index.py

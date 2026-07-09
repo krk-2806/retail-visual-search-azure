@@ -5,6 +5,7 @@
 - Azure resource screenshots: resource group, Blob Storage container, Function App, Azure AI Search index, Key Vault, Azure AI Vision, and Custom Vision project.
 - Demo screenshots: catalog upload, keyword search results, visual search results, and at least one indexed document in Azure AI Search.
 - Short report or presentation using the sections below.
+- Live frontend URL: https://rvsproj31921-ui.azurewebsites.net
 
 ## Demo Flow
 1. Upload catalog images to the `raw-catalog` Blob Storage container.
